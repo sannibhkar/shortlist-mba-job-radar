@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Shortlist App Icon">
+  <defs>
+    <clipPath id="squircle">
+      <rect x="4" y="4" width="120" height="120" rx="28" ry="28" />
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090F1E" />
+      <stop offset="55%" stop-color="#132245" />
+      <stop offset="100%" stop-color="#1B326B" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="63%" cy="33%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="4" y="4" width="120" height="120" fill="url(#bgGrad)" />
+    <circle cx="64" cy="64" r="50" fill="url(#glowGrad)" />
+    <!-- Top highlighted bar -->
+    <rect x="31" y="40" width="44" height="10" rx="5" fill="url(#barGrad)" />
+    <!-- Luminous status dot -->
+    <circle cx="85" cy="45" r="5.2" fill="#FFFFFF" />
+    <!-- Middle bar -->
+    <rect x="31" y="59" width="52" height="10" rx="5" fill="#FFFFFF" />
+    <!-- Bottom muted bar -->
+    <rect x="31" y="78" width="37" height="10" rx="5" fill="#8FA8D0" />
+  </g>
+  <rect x="4" y="4" width="120" height="120" rx="28" ry="28" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5" />
+</svg>
