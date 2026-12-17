@@ -8,11 +8,13 @@
 
 [![Platform](https://img.shields.io/badge/Platform-Android%20(API%2026--35)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com)
 [![Language](https://img.shields.io/badge/Kotlin-Jetpack%20Compose%20%2B%20Material%20You-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org)
-[![Release](https://img.shields.io/badge/Release-v1.4.0%20Signed%20APK-1E3A8A?style=for-the-badge)](app/build/outputs/apk/release)
+[![Release](https://img.shields.io/badge/Release-v1.4.0%20Signed%20APK-1E3A8A?style=for-the-badge)](https://github.com/sannibhkar/shortlist-mba-job-radar/releases/tag/v1.4.0)
 [![AI Engine](https://img.shields.io/badge/AI-Gemini%20Flash%20%2B%20Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev)
-[![Role Focus](https://img.shields.io/badge/Author-MBA%20Project%20Management%20Candidate-0F766E?style=for-the-badge)](#about-the-builder--project-management-case-study)
+[![Role Focus](https://img.shields.io/badge/Author-MBA%20Project%20Management%20Student-0F766E?style=for-the-badge)](#about-the-builder--project-management-case-study)
 
-*A native, privacy-first Android application that aggregates Indian off-campus MBA openings across **20+ job portals**, **17+ ATS hiring systems**, and **100+ target recruiters**, ranks matches against a redacted resume or manual filters, and updates a resizable **Material You** home screen widget.*
+*A native, privacy-first Android application built by an **MBA Project Management college student** with **zero prior coding experience**—aggregating Indian off-campus MBA openings across **20+ job portals**, **17+ ATS hiring systems**, and **100+ target recruiters**, ranking matches against a redacted resume or manual filters, and updating a resizable **Material You** home screen widget.*
+
+[Architecture & Implementation Plan](docs/IMPLEMENTATION_PLAN.md) • [Download APK (`v1.4.0` Release)](https://github.com/sannibhkar/shortlist-mba-job-radar/releases/tag/v1.4.0) • [Vibe-Coding Prompt Playbook](#vibe-coding-playbook-how-i-built-this-with-google-antigravity) • [LinkedIn Showcase Copy](docs/LINKEDIN_POST.md)
 
 </div>
 
@@ -20,9 +22,11 @@
 
 ## About the Builder & Project Management Case Study
 
-I am an **MBA student specializing in Project Management** in India with **no formal software engineering or Android coding background**. Navigating off-campus MBA placements meant tracking dozens of fragmented job boards, company career sites, LinkedIn/WhatsApp posts, and spreadsheets while avoiding stale links and duplicate postings.
+I am a **college student pursuing an MBA in Project Management** in India with **no prior coding background**. Like many MBA students exploring off-campus opportunities, I found myself spending hours switching between 20+ fragmented job portals, corporate career pages, WhatsApp/LinkedIn forwards, and manual trackers—often running into duplicate listings and expired roles.
 
-Instead of relying on manual tracking, I treated this problem as an **end-to-end Product & Project Management initiative**, partnering with **Google Antigravity** through iterative prompt-driven development ("vibe coding") to scope, architect, test, dogfood on a physical device, and ship **4 progressive release versions (`v1.0.0` to `v1.4.0`)**.
+Rather than relying on manual spreadsheets, I approached this as an **end-to-end Product & Project Management build**—using structured prompts and **vibe coding in Google Antigravity** to translate clear product specs, user flows, governance constraints, and physical-device QA into a shipping Android application across **4 iterative releases (`v1.0.0` -> `v1.4.0`)**.
+
+*(Full blueprint available in [docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md).)*
 
 ### Core Project & Product Management Competencies Applied
 - **Requirements Engineering & Chartering:** Defined strict functional specs, non-functional privacy constraints, legal compliance boundaries (zero unauthorized scraping, zero login automation), and an explicit 6-phase delivery plan with gate reviews before writing code.
